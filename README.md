@@ -2,7 +2,7 @@
 
 **Приложение / Application:** GEMcrusher (com.ciberprime.gemcrusher)  
 
-**Разработчик / Developer:** osipov sergei vladimirovich  
+**Разработчик / Developer:** osipov sergei vladimirovich  (CiberPrime)
 
 **Контактный e-mail / Contact e-mail:** ciberprime@yandex.ru  
 
